@@ -30,6 +30,12 @@ pub const BLUE: Color = Color {
     b: 241,
     a: 255,
 };
+pub const GREEN: Color = Color {
+    r: 0,
+    g: 228,
+    b: 48,
+    a: 255,
+};
 
 #[link(name = "raylib")]
 unsafe extern "C" {
